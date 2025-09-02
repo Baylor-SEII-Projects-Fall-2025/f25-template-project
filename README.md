@@ -43,10 +43,10 @@ In other words:
 
 1. Install **Intellij IDEA Ultimate Edition**: https://www.jetbrains.com/idea/download
    -  You will need to create a JetBrains account using your student/Baylor email address to get a free license for the Ultimate edition. We **will** be using features of the Ultimate edition during this project, so make sure to get it even if you already have the community edition installed.
-2. Install **Java 23** (OpenJDK):
-   - Windows: https://www.oracle.com/java/technologies/downloads/#jdk23-windows
-   - MacOS: https://www.oracle.com/java/technologies/downloads/#jdk23-mac
-   - Feel free to install Java 23 in any other way that makes sense for your local environment (such as if you are running Linux or using a package manager like Homebrew or Chocolatey).
+2. Install **Java 24** (OpenJDK):
+   - Windows: https://www.oracle.com/java/technologies/downloads/#jdk24-windows
+   - MacOS: https://www.oracle.com/java/technologies/downloads/#jdk24-mac
+   - Feel free to install Java 24 in any other way that makes sense for your local environment (such as if you are running Linux or using a package manager like Homebrew or Chocolatey).
 3. Setup the project in IntelliJ IDEA:
    1. Open the project at the `/book-club-api` directory in IntelliJ. In older versions of IntelliJ, you may need to click "Import from existing sources" instead and choose the `/book-club-api` directory.
    2. IntelliJ should autodetect the Gradle project and start downloading dependencies. Confirm that this is happenening by looking for a progress bar in the bottom right of the window.
